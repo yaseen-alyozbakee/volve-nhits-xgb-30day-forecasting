@@ -1,0 +1,20 @@
+{
+  "study": "Retrospective actual-future-operating-information oracle, explicitly requested by the user",
+  "not_an_operational_forecast": "Actual future measured operating values are provided for all30 target dates. They are unavailable at issuance in ordinary operation. This experiment cannot establish causal30-day forecasting accuracy or accuracy under noisy operating plans.",
+  "target": "BORE_OIL_VOL daily volume in Sm3, horizon30 calendar days",
+  "future_allowlist": ["ON_STREAM_HRS", "AVG_CHOKE_SIZE_P", "AVG_WHP_P", "AVG_WHT_P", "AVG_DOWNHOLE_PRESSURE", "AVG_DOWNHOLE_TEMPERATURE", "AVG_DP_TUBING", "AVG_ANNULUS_PRESS", "DP_CHOKE_SIZE"],
+  "future_forbidden": ["BORE_OIL_VOL", "BORE_GAS_VOL", "BORE_WAT_VOL", "BORE_WI_VOL"],
+  "groups": ["causal control: no future columns", "hours only", "hours plus choke and measured pressure/temperature variables"],
+  "handling": "Future operating NaNs retained with explicit missingness and native XGB routing. Original values retained, including25 on-stream hours. No target imputation. Known-zero-hours gate compared both on and off, selected only on validation. Source contains a zero-hours/positive-oil exception, retained in audit and scoring.",
+  "base": "Reuse original N04 three-seed ensemble checkpoints. NHiTS history-only. Future operating variables enter learned XGBoost residual correction; no claim that neural core itself receives future exogenous variables.",
+  "residual_oof": "V1 donors OOF1 June-Sept2014 and OOF2 Oct-Dec2014; V2 addsV1 Jan-Jun2015; final addsV2 Jul-Dec2015. Every base fit train target cutoff is before held-out period. Same seeds11,29,47 ensemble as final.",
+  "validation": [["2015-01-01", "2015-06-30"], ["2015-07-01", "2015-12-31"]],
+  "confirmation": [["2016-01-01", "2016-04-30"], ["2016-05-01", "2016-09-17"]],
+  "final_fit_cutoff": "2015-12-31; no parameter retraining during either2016 period",
+  "comparison_origins": "Identical to original research:92 and111 origins per well,203 total. All30 daily targets observed. Same historical eligibility. No dropping origins for future-covariate missingness.",
+  "search": "4 tree settings x3 residual groups;4 tree settings x2 standalone oracle groups. Strength0,.25,.5,1 and persistence weights0,.25,.5,.75; known-zero-hour gate on/off for oracle only. Best positive-correction hybrid and zero-correction ablation both recorded.",
+  "objective": "Equal mean over3wells x2 validation periods of0.5*(RMSE/persistence_RMSE + MAE/persistence_MAE). Final settings frozen and hashed before scenario confirmation; no2016-based refinement.",
+  "outputs": "Full daily, days1/7/15/30, separate cumulative30; perwell/period and equal-well macro. Compare original hybrid, retuned causal control, hours-gated original, oracle hybrids and standalone XGB with same future information.",
+  "uncertainty": "Paired60-origin moving blocks,2000 draws, with30/90 sensitivity; perwellperiod only. Short periods and nonstationarity limit inference.",
+  "interpretation": "2016 results were already inspected; this followup is an exploratory oracle development experiment, never an untouched test and never equivalent to the prior information set. No60-day extension."
+}

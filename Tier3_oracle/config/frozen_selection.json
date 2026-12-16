@@ -1,0 +1,129 @@
+{
+  "frozen_at_utc": "2026-10-08T23:19:02.718247+00:00",
+  "selection": {
+    "hybrids": {
+      "causal": {
+        "group": "causal",
+        "config": "T3",
+        "strength": 0.25,
+        "persistence_weight": 0.75,
+        "gate": false,
+        "objective": 0.9240402144384706
+      },
+      "hours": {
+        "group": "hours",
+        "config": "T0",
+        "strength": 1.0,
+        "persistence_weight": 0.5,
+        "gate": true,
+        "objective": 0.7627779161098767
+      },
+      "operations": {
+        "group": "operations",
+        "config": "T2",
+        "strength": 1.0,
+        "persistence_weight": 0.25,
+        "gate": true,
+        "objective": 0.7118772796956684
+      }
+    },
+    "zero_correction_ablations": {
+      "causal": {
+        "group": "causal",
+        "config": "T0",
+        "strength": 0.0,
+        "persistence_weight": 0.5,
+        "gate": false,
+        "objective": 0.9381608531041858
+      },
+      "hours": {
+        "group": "hours",
+        "config": "T0",
+        "strength": 0.0,
+        "persistence_weight": 0.5,
+        "gate": true,
+        "objective": 0.8081114080318058
+      },
+      "operations": {
+        "group": "operations",
+        "config": "T3",
+        "strength": 0.0,
+        "persistence_weight": 0.5,
+        "gate": true,
+        "objective": 0.8081114080318058
+      }
+    },
+    "standalone": {
+      "hours": {
+        "group": "hours",
+        "config": "T0",
+        "gate": true,
+        "objective": 0.682411025507555
+      },
+      "operations": {
+        "group": "operations",
+        "config": "T0",
+        "gate": false,
+        "objective": 0.668465666531845
+      }
+    },
+    "tree_configs": {
+      "T0": {
+        "depth": 2,
+        "trees": 300,
+        "regularization": 30,
+        "recency": 730
+      },
+      "T1": {
+        "depth": 3,
+        "trees": 500,
+        "regularization": 20,
+        "recency": 730
+      },
+      "T2": {
+        "depth": 4,
+        "trees": 500,
+        "regularization": 50,
+        "recency": 365
+      },
+      "T3": {
+        "depth": 3,
+        "trees": 700,
+        "regularization": 50,
+        "recency": 0
+      }
+    },
+    "primary_oracle_group": "operations",
+    "base_neural_config": {
+      "length": 90,
+      "width": 32,
+      "dropout": 0.1,
+      "pools": [
+        4,
+        2,
+        1
+      ],
+      "downs": [
+        8,
+        4,
+        1
+      ],
+      "blocks": 1,
+      "horizon": 30,
+      "lr": 0.001,
+      "weight_decay": 0.001,
+      "loss": "mixed",
+      "steps": 350,
+      "batch_size": 128,
+      "recency": 730
+    },
+    "source_sha256": "514d4e38763e09be7fbad12313429909b9799b1a6ec999bf5f36e0df1b6c9cae",
+    "protocol_sha256": "14bb46b9b08854577d185bf9053bbb2aa9b92cd3bec4add762656656c5c63fc9"
+  },
+  "sha256": "b12646d451ebe2c875849ea2c4b03dc4906a59a1383c12a2a9979f1b9f9ea007",
+  "code_hashes": {
+    "oracle.py": "55ff2da689b3dc39eccef0a1a9e3443eb782fc3648fe025ec7275f6b839ce5ab",
+    "src/data.py": "39fe89fc955c4e001ff3db2bf2d2efbc96f8dff3201d05e297a9d48dc2ec11c9",
+    "src/neural.py": "a0b417907e99dc7b06f0f1cb3a0a114751576324164f7ddc2137cb6ca22db430"
+  }
+}

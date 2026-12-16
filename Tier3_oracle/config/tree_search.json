@@ -1,0 +1,26 @@
+{
+  "T0": {
+    "depth": 2,
+    "trees": 300,
+    "regularization": 30,
+    "recency": 730
+  },
+  "T1": {
+    "depth": 3,
+    "trees": 500,
+    "regularization": 20,
+    "recency": 730
+  },
+  "T2": {
+    "depth": 4,
+    "trees": 500,
+    "regularization": 50,
+    "recency": 365
+  },
+  "T3": {
+    "depth": 3,
+    "trees": 700,
+    "regularization": 50,
+    "recency": 0
+  }
+}
