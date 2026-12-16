@@ -1,0 +1,50 @@
+{
+  "C0": {
+    "depth": 1,
+    "trees": 200,
+    "recency": 730,
+    "features": "oil",
+    "residual_features": "full",
+    "reg_lambda": 50
+  },
+  "C1": {
+    "depth": 2,
+    "trees": 250,
+    "recency": 730,
+    "features": "ops",
+    "residual_features": "full",
+    "reg_lambda": 30
+  },
+  "C2": {
+    "depth": 3,
+    "trees": 300,
+    "recency": 730,
+    "features": "ops",
+    "residual_features": "full",
+    "reg_lambda": 30
+  },
+  "C3": {
+    "depth": 2,
+    "trees": 200,
+    "recency": 365,
+    "features": "ops",
+    "residual_features": "full",
+    "reg_lambda": 50
+  },
+  "C4": {
+    "depth": 2,
+    "trees": 250,
+    "recency": 0,
+    "features": "oil",
+    "residual_features": "full",
+    "reg_lambda": 30
+  },
+  "C5": {
+    "depth": 2,
+    "trees": 250,
+    "recency": 730,
+    "features": "ops",
+    "residual_features": "point",
+    "reg_lambda": 30
+  }
+}

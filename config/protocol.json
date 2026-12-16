@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "horizon_calendar_days": 30,
+  "target": "BORE_OIL_VOL",
+  "unit_policy": "BORE_OIL_VOL is daily oil volume in Sm3: units corroborated by row2 of Monthly Production Data and all247 matched well-month sum reconciliations; no conversion.",
+  "wells": [
+    "F12",
+    "F11",
+    "F14"
+  ],
+  "training": "Separate models for each well, expanding history, no cross-well training. Fixed optimizer steps; no evaluation early stopping.",
+  "common_eligibility": "180 calendar days of input; causal oil forward fill at most 7 days; origin observed; all 30 daily targets observed. Observed zeros retained. Every model uses identical eligible origins.",
+  "issuance": "Daily after day-end production and past operating variables are available. Latest observations update inputs. Model parameters fixed within each validation fold and throughout both confirmation periods.",
+  "oof": [
+    [
+      "2014-06-01",
+      "2014-09-30"
+    ],
+    [
+      "2014-10-01",
+      "2014-12-31"
+    ]
+  ],
+  "validation": [
+    [
+      "2015-01-01",
+      "2015-06-30"
+    ],
+    [
+      "2015-07-01",
+      "2015-12-31"
+    ]
+  ],
+  "confirmation": [
+    [
+      "2016-01-01",
+      "2016-04-30"
+    ],
+    [
+      "2016-05-01",
+      "2016-09-17"
+    ]
+  ],
+  "boundary_rule": "All 30 target dates must be inside a single held-out period. Train target end strictly before held-out target start; training complete by earliest forecast origin.",
+  "final_train_cutoff": "2015-12-31",
+  "residual_training": "Chronological out-of-fold predictions from the same three-seed ensemble as inference. V1 correction uses OOF1+OOF2. V2 adds OOF V1. Final adds OOF V2. No in-sample base residuals.",
+  "validation_objective": "Equal mean across well-period cells of 0.5*(model RMSE/persistence RMSE + model MAE/persistence MAE).",
+  "screen": "18 meaningful neural configurations screened on F12 two validation folds, seed 11. Top two configurations refined using seeds 11,29,47 on all three wells, both folds. Standalone means, ridge and XGB separately tuned on all wells/validation cells.",
+  "search_limit": "18 neural + 6 standalone XGB + 4 ridge + 4 historical mean + 6 residual tree configurations. Deterministic correction/blending grid calibration recorded separately. Alternative persistence-XGB residual ensemble permitted only if validation gives weak NHiTS hybrid benefits.",
+  "seeds": [
+    11,
+    29,
+    47
+  ],
+  "bootstrap": "Paired moving calendar blocks of 60 origins (days), 2000 replicates within each well/period; sensitivity 30 and 90 days. Overlapping forecast windows are not independent; short periods yield weak uncertainty information. Conditional on fitted models, no training uncertainty included.",
+  "conditions": "Posthoc truth-based descriptive labels: shutdown=all 30 target values zero; restart=origin zero and any target positive; transition=other windows containing zero/nonzero change OR abs(mean target-origin)/max(origin,50)>0.5; normal=remaining. Labels never supplied to model.",
+  "acceptance": "RMSE reduction>=10%; MAE reduction>=5%; outperform strongest validation-selected standalone component in both; positive day30 R2; assess every well-period, per-well aggregate, macro. Strict overall success requires all criteria for each well-period. No 60-day extension without this.",
+  "test_status": "Confirmation/development only. Historical Volve outcomes have already been inspected. No genuinely untouched final test is claimed.",
+  "pre_freeze_amendment": "Zero-correction validation ablation added after independent protocol review, before any2016 confirmation scoring. Select best valid family including ablations/baselines; never force a positive correction to be called useful."
+}

@@ -1,0 +1,416 @@
+{
+  "N00": {
+    "length": 90,
+    "width": 64,
+    "dropout": 0.1,
+    "pools": [
+      4,
+      2,
+      1
+    ],
+    "downs": [
+      8,
+      4,
+      1
+    ],
+    "blocks": 1,
+    "horizon": 30,
+    "lr": 0.001,
+    "weight_decay": 0.001,
+    "loss": "mixed",
+    "steps": 350,
+    "batch_size": 128,
+    "recency": 730
+  },
+  "N01": {
+    "length": 60,
+    "width": 64,
+    "dropout": 0.1,
+    "pools": [
+      4,
+      2,
+      1
+    ],
+    "downs": [
+      8,
+      4,
+      1
+    ],
+    "blocks": 1,
+    "horizon": 30,
+    "lr": 0.001,
+    "weight_decay": 0.001,
+    "loss": "mixed",
+    "steps": 350,
+    "batch_size": 128,
+    "recency": 730
+  },
+  "N02": {
+    "length": 120,
+    "width": 64,
+    "dropout": 0.1,
+    "pools": [
+      4,
+      2,
+      1
+    ],
+    "downs": [
+      8,
+      4,
+      1
+    ],
+    "blocks": 1,
+    "horizon": 30,
+    "lr": 0.001,
+    "weight_decay": 0.001,
+    "loss": "mixed",
+    "steps": 350,
+    "batch_size": 128,
+    "recency": 730
+  },
+  "N03": {
+    "length": 180,
+    "width": 64,
+    "dropout": 0.1,
+    "pools": [
+      4,
+      2,
+      1
+    ],
+    "downs": [
+      8,
+      4,
+      1
+    ],
+    "blocks": 1,
+    "horizon": 30,
+    "lr": 0.001,
+    "weight_decay": 0.001,
+    "loss": "mixed",
+    "steps": 350,
+    "batch_size": 128,
+    "recency": 730
+  },
+  "N04": {
+    "length": 90,
+    "width": 32,
+    "dropout": 0.1,
+    "pools": [
+      4,
+      2,
+      1
+    ],
+    "downs": [
+      8,
+      4,
+      1
+    ],
+    "blocks": 1,
+    "horizon": 30,
+    "lr": 0.001,
+    "weight_decay": 0.001,
+    "loss": "mixed",
+    "steps": 350,
+    "batch_size": 128,
+    "recency": 730
+  },
+  "N05": {
+    "length": 90,
+    "width": 128,
+    "dropout": 0.1,
+    "pools": [
+      4,
+      2,
+      1
+    ],
+    "downs": [
+      8,
+      4,
+      1
+    ],
+    "blocks": 1,
+    "horizon": 30,
+    "lr": 0.001,
+    "weight_decay": 0.001,
+    "loss": "mixed",
+    "steps": 350,
+    "batch_size": 128,
+    "recency": 730
+  },
+  "N06": {
+    "length": 90,
+    "width": 64,
+    "dropout": 0.0,
+    "pools": [
+      4,
+      2,
+      1
+    ],
+    "downs": [
+      8,
+      4,
+      1
+    ],
+    "blocks": 1,
+    "horizon": 30,
+    "lr": 0.001,
+    "weight_decay": 0.001,
+    "loss": "mixed",
+    "steps": 350,
+    "batch_size": 128,
+    "recency": 730
+  },
+  "N07": {
+    "length": 90,
+    "width": 64,
+    "dropout": 0.25,
+    "pools": [
+      4,
+      2,
+      1
+    ],
+    "downs": [
+      8,
+      4,
+      1
+    ],
+    "blocks": 1,
+    "horizon": 30,
+    "lr": 0.001,
+    "weight_decay": 0.001,
+    "loss": "mixed",
+    "steps": 350,
+    "batch_size": 128,
+    "recency": 730
+  },
+  "N08": {
+    "length": 90,
+    "width": 64,
+    "dropout": 0.1,
+    "pools": [
+      4,
+      2,
+      1
+    ],
+    "downs": [
+      8,
+      4,
+      1
+    ],
+    "blocks": 1,
+    "horizon": 30,
+    "lr": 0.001,
+    "weight_decay": 0.001,
+    "loss": "mae",
+    "steps": 350,
+    "batch_size": 128,
+    "recency": 730
+  },
+  "N09": {
+    "length": 90,
+    "width": 64,
+    "dropout": 0.1,
+    "pools": [
+      4,
+      2,
+      1
+    ],
+    "downs": [
+      8,
+      4,
+      1
+    ],
+    "blocks": 1,
+    "horizon": 30,
+    "lr": 0.001,
+    "weight_decay": 0.001,
+    "loss": "huber",
+    "steps": 350,
+    "batch_size": 128,
+    "recency": 730
+  },
+  "N10": {
+    "length": 90,
+    "width": 64,
+    "dropout": 0.1,
+    "pools": [
+      4,
+      2,
+      1
+    ],
+    "downs": [
+      8,
+      4,
+      1
+    ],
+    "blocks": 1,
+    "horizon": 30,
+    "lr": 0.001,
+    "weight_decay": 0.001,
+    "loss": "mse",
+    "steps": 350,
+    "batch_size": 128,
+    "recency": 730
+  },
+  "N11": {
+    "length": 90,
+    "width": 64,
+    "dropout": 0.1,
+    "pools": [
+      4,
+      2,
+      1
+    ],
+    "downs": [
+      8,
+      4,
+      1
+    ],
+    "blocks": 1,
+    "horizon": 30,
+    "lr": 0.001,
+    "weight_decay": 0.001,
+    "loss": "mixed",
+    "steps": 350,
+    "batch_size": 128,
+    "recency": 365
+  },
+  "N12": {
+    "length": 90,
+    "width": 64,
+    "dropout": 0.1,
+    "pools": [
+      4,
+      2,
+      1
+    ],
+    "downs": [
+      8,
+      4,
+      1
+    ],
+    "blocks": 1,
+    "horizon": 30,
+    "lr": 0.001,
+    "weight_decay": 0.001,
+    "loss": "mixed",
+    "steps": 350,
+    "batch_size": 128,
+    "recency": 0
+  },
+  "N13": {
+    "length": 90,
+    "width": 64,
+    "dropout": 0.1,
+    "pools": [
+      4,
+      2,
+      1
+    ],
+    "downs": [
+      8,
+      4,
+      1
+    ],
+    "blocks": 1,
+    "horizon": 30,
+    "lr": 0.0005,
+    "weight_decay": 0.001,
+    "loss": "mixed",
+    "steps": 700,
+    "batch_size": 128,
+    "recency": 730
+  },
+  "N14": {
+    "length": 90,
+    "width": 64,
+    "dropout": 0.1,
+    "pools": [
+      4,
+      2,
+      1
+    ],
+    "downs": [
+      8,
+      4,
+      1
+    ],
+    "blocks": 1,
+    "horizon": 30,
+    "lr": 0.001,
+    "weight_decay": 0.001,
+    "loss": "mixed",
+    "steps": 200,
+    "batch_size": 128,
+    "recency": 730
+  },
+  "N15": {
+    "length": 90,
+    "width": 64,
+    "dropout": 0.1,
+    "pools": [
+      8,
+      4,
+      1
+    ],
+    "downs": [
+      15,
+      5,
+      1
+    ],
+    "blocks": 1,
+    "horizon": 30,
+    "lr": 0.001,
+    "weight_decay": 0.001,
+    "loss": "mixed",
+    "steps": 350,
+    "batch_size": 128,
+    "recency": 730
+  },
+  "N16": {
+    "length": 90,
+    "width": 32,
+    "dropout": 0.1,
+    "pools": [
+      4,
+      2,
+      1
+    ],
+    "downs": [
+      8,
+      4,
+      1
+    ],
+    "blocks": 2,
+    "horizon": 30,
+    "lr": 0.001,
+    "weight_decay": 0.001,
+    "loss": "mixed",
+    "steps": 350,
+    "batch_size": 128,
+    "recency": 730
+  },
+  "N17": {
+    "length": 120,
+    "width": 64,
+    "dropout": 0.1,
+    "pools": [
+      4,
+      2,
+      1
+    ],
+    "downs": [
+      8,
+      4,
+      1
+    ],
+    "blocks": 1,
+    "horizon": 30,
+    "lr": 0.001,
+    "weight_decay": 0.01,
+    "loss": "mixed",
+    "steps": 350,
+    "batch_size": 128,
+    "recency": 730
+  }
+}

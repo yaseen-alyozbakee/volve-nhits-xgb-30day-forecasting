@@ -1,0 +1,76 @@
+{
+  "mean7": {
+    "kind": "mean",
+    "window": 7
+  },
+  "mean30": {
+    "kind": "mean",
+    "window": 30
+  },
+  "mean90": {
+    "kind": "mean",
+    "window": 90
+  },
+  "mean180": {
+    "kind": "mean",
+    "window": 180
+  },
+  "ridge1.0": {
+    "kind": "ridge",
+    "alpha": 1.0
+  },
+  "ridge100.0": {
+    "kind": "ridge",
+    "alpha": 100.0
+  },
+  "ridge1000.0": {
+    "kind": "ridge",
+    "alpha": 1000.0
+  },
+  "ridge10000.0": {
+    "kind": "ridge",
+    "alpha": 10000.0
+  },
+  "X0": {
+    "kind": "xgb",
+    "depth": 2,
+    "features": "oil",
+    "recency": 730,
+    "trees": 300
+  },
+  "X1": {
+    "kind": "xgb",
+    "depth": 3,
+    "features": "ops",
+    "recency": 730,
+    "trees": 300
+  },
+  "X2": {
+    "kind": "xgb",
+    "depth": 2,
+    "features": "ops",
+    "recency": 365,
+    "trees": 300
+  },
+  "X3": {
+    "kind": "xgb",
+    "depth": 4,
+    "features": "ops",
+    "recency": 730,
+    "trees": 400
+  },
+  "X4": {
+    "kind": "xgb",
+    "depth": 2,
+    "features": "ops",
+    "recency": 0,
+    "trees": 300
+  },
+  "X5": {
+    "kind": "xgb",
+    "depth": 2,
+    "features": "oil",
+    "recency": 365,
+    "trees": 600
+  }
+}

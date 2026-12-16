@@ -1,0 +1,155 @@
+{
+  "frozen_at_utc": "2026-10-08T18:01:47.859961+00:00",
+  "selection": {
+    "primary": {
+      "config": "N04",
+      "correction": "C4",
+      "strength": 0.25,
+      "persistence_weight": 0.75,
+      "objective": 0.9270217615777198
+    },
+    "neural_config": {
+      "length": 90,
+      "width": 32,
+      "dropout": 0.1,
+      "pools": [
+        4,
+        2,
+        1
+      ],
+      "downs": [
+        8,
+        4,
+        1
+      ],
+      "blocks": 1,
+      "horizon": 30,
+      "lr": 0.001,
+      "weight_decay": 0.001,
+      "loss": "mixed",
+      "steps": 350,
+      "batch_size": 128,
+      "recency": 730
+    },
+    "correction_config": {
+      "depth": 2,
+      "trees": 250,
+      "recency": 0,
+      "features": "oil",
+      "residual_features": "full",
+      "reg_lambda": 30
+    },
+    "standalone_neural": "N04",
+    "standalone_neural_config": {
+      "length": 90,
+      "width": 32,
+      "dropout": 0.1,
+      "pools": [
+        4,
+        2,
+        1
+      ],
+      "downs": [
+        8,
+        4,
+        1
+      ],
+      "blocks": 1,
+      "horizon": 30,
+      "lr": 0.001,
+      "weight_decay": 0.001,
+      "loss": "mixed",
+      "steps": 350,
+      "batch_size": 128,
+      "recency": 730
+    },
+    "baseline_names": {
+      "mean": "mean7",
+      "ridge": "ridge10000.0",
+      "xgb": "X0"
+    },
+    "baseline_configs": {
+      "mean": {
+        "kind": "mean",
+        "window": 7
+      },
+      "ridge": {
+        "kind": "ridge",
+        "alpha": 10000.0
+      },
+      "xgb": {
+        "kind": "xgb",
+        "depth": 2,
+        "features": "oil",
+        "recency": 730,
+        "trees": 300
+      }
+    },
+    "alternative": {
+      "xgb_weight": 0.25,
+      "objective": 0.8855360387912491
+    },
+    "seeds": [
+      11,
+      29,
+      47
+    ],
+    "selected_family": "Ridge_XGB",
+    "candidate_validation_objectives": {
+      "NHiTS_XGB": 0.9270217615777198,
+      "NHiTS_Persistence": 0.9381608531041858,
+      "Ridge_XGB": 0.8855360387912491,
+      "Persistence": 1.0,
+      "NHiTS": 1.0263530204265587,
+      "XGBoost": 1.0008074678551402,
+      "Ridge": 0.8911176254963472,
+      "Historical_mean": 0.960761383710941
+    },
+    "ablation": {
+      "config": "N04",
+      "correction": "C1",
+      "strength": 0.0,
+      "persistence_weight": 0.5,
+      "objective": 0.9381608531041858
+    },
+    "ablation_neural_config": {
+      "length": 90,
+      "width": 32,
+      "dropout": 0.1,
+      "pools": [
+        4,
+        2,
+        1
+      ],
+      "downs": [
+        8,
+        4,
+        1
+      ],
+      "blocks": 1,
+      "horizon": 30,
+      "lr": 0.001,
+      "weight_decay": 0.001,
+      "loss": "mixed",
+      "steps": 350,
+      "batch_size": 128,
+      "recency": 730
+    },
+    "correction_adds_validation_value": true,
+    "strongest_primary_component": "XGBoost",
+    "component_validation_objectives": {
+      "NHiTS": 1.0263530204265587,
+      "XGBoost": 1.0008074678551402
+    },
+    "protocol_sha256": "36ab0085f1d4a9f414ad2e32600c44f542df66eae8b15bbfeaba75cfbc408be1",
+    "source_sha256": "514d4e38763e09be7fbad12313429909b9799b1a6ec999bf5f36e0df1b6c9cae"
+  },
+  "sha256": "8bd6cae87bb779dec434f4231e26b04b8a739f47a54a0b922c0283df5a261f79",
+  "source_code_sha256": {
+    "run.py": "35293bb8db5b796364b842695ea8ac9e5e052da12018f3ec9c7c29e9bb92e8bb",
+    "src/data.py": "39fe89fc955c4e001ff3db2bf2d2efbc96f8dff3201d05e297a9d48dc2ec11c9",
+    "src/neural.py": "a0b417907e99dc7b06f0f1cb3a0a114751576324164f7ddc2137cb6ca22db430",
+    "src/inference.py": "d5bedd4853fa6c560aa5002bc9d3db0abee0e761222690cac7ba23dfe68cd73e",
+    "src/previous_hybrid.py": "0aaee28c221e54b87b461836b0ed106994da63e75c36f4c3eee43ac87e8d96d3"
+  }
+}
